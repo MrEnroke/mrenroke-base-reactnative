@@ -1,0 +1,1 @@
+export { fetchSomeData } from './someService';

@@ -1,0 +1,11 @@
+{
+  "common": {
+    "ok": "Aceptar",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "loading": "Cargando..."
+  },
+  "userProfile": {
+    "title": "Perfil de usuario"
+  }
+}

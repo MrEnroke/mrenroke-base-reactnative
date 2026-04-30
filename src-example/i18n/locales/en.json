@@ -1,0 +1,11 @@
+{
+  "common": {
+    "ok": "OK",
+    "cancel": "Cancel",
+    "save": "Save",
+    "loading": "Loading..."
+  },
+  "userProfile": {
+    "title": "User Profile"
+  }
+}
